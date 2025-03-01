@@ -31,7 +31,7 @@ To get started with the Viet Vibe Foundation web project, please follow the inst
    - Follow the instructions in the README file for environment installation steps.
 
 3. **Environment Variables:**
-   - Make sure you have the necessary environment variables set up. These can be found in the **Env Doc** (only accessible to officers with a VVF Gmail account).
+   - Make sure you have the necessary environment variables set up. These can be found in the [**Env Doc**](https://docs.google.com/spreadsheets/d/1HWzT14xOBQg8zwtJ3RfTpdCH8ENshvoSRAO7LeGP1IM/edit?usp=sharing) (only accessible to officers with a VVF Gmail account).
 
 ---
 
