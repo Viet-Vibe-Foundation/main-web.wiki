@@ -142,6 +142,7 @@ As part of our commitment to accessibility, please ensure that all components us
    - Use only fonts from `lib/ui/fonts`.
    - Use Next.js font as CSS variables within CSS modules to apply to specific components.
 
-3. **CSS Module Optimization:**
-   - Group related font and styling rules together in the CSS.
+3. **CSS Optimization:**
+   - Group related font and styling rules together in the CSS (in this folder "lib/ui/css").
    - Check for existing styles before creating new ones to avoid duplication.
+![image](https://github.com/user-attachments/assets/e291e283-0238-43bf-bfc9-5b370d6303fa)
