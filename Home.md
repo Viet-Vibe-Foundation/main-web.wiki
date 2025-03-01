@@ -139,7 +139,7 @@ As part of our commitment to accessibility, please ensure that all components us
    - The `xxl` is the image ID, and `sz=w1000` ensures the image size is optimized.
 
 2. **Font Usage:**
-   - Use **_only _** fonts from `lib/ui/fonts`. They are Google font library suited for web development
+   - Use **only ** fonts from `lib/ui/fonts`. They are Google font library suited for web development
    - There are two main fonts:
      - Header font: [Tai Heritage Pro](https://fonts.google.com/specimen/Tai+Heritage+Pro)
      - Text font: [Roboto](https://fonts.google.com/specimen/Roboto)
