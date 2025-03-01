@@ -139,8 +139,11 @@ As part of our commitment to accessibility, please ensure that all components us
    - The `xxl` is the image ID, and `sz=w1000` ensures the image size is optimized.
 
 2. **Font Usage:**
-   - Use only fonts from `lib/ui/fonts`.
-   - Use Next.js font as CSS variables within CSS modules to apply to specific components.
+   - Use **_only _** fonts from `lib/ui/fonts`. They are Google font library suited for web development
+   - There are two main fonts:
+     - Header font: [Tai Heritage Pro](https://fonts.google.com/specimen/Tai+Heritage+Pro)
+     - Text font: [Roboto](https://fonts.google.com/specimen/Roboto)
+   - We will use them using CSS variables (Please refer to "lib/ui/css/header.css" for more info)
 
 3. **CSS Optimization:**
    - Group related font and styling rules together in the CSS (in this folder "lib/ui/css").
