@@ -94,7 +94,7 @@ To contribute to the project, please follow these steps:
    - A basic spell checker for codes and comments
    - In VS Code, go to Extensions → Search for "Code Spell Checker".
 
-3. ** Tailwind CSS IntelliSense _(Required)_:**
+3. **Tailwind CSS IntelliSense _(Required)_:**
    - Extension for autocompleting Tailwind CSS, display CSS info by hovering, etc.
    - In VS Code, go to Extensions → Search for "Tailwind CSS IntelliSense".
 
@@ -103,9 +103,11 @@ To contribute to the project, please follow these steps:
    - In VS Code, go to Extensions → Search for "Color Highlight".
 
 4. **Custom CSS Class:**
+
    a. **CSS Peek**:
      - Allow you to navigate to custom CSS classes (note that CSS custom class will not display info on hover, and please refer to [CSS Section](##CSS) for more info on custom CSS classes)
      - In VS Code, go to Extensions → Search for "CSS Peek".
+
    b. **IntelliSense for CSS class names in HTML:**
      - Allow auto-complete custom CSS classes
      - In VS Code, go to Extensions → Search for "IntelliSense for CSS class names in HTML".
