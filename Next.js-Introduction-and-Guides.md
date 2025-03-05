@@ -102,6 +102,7 @@ The App Router improves both performance and developer experience by offering:
 - Optimize API requests in Server Components to reduce client-side network calls.
 - Leverage **loading UI states** with React Suspense for better UX.
 
+--
 # Routing in Next.js App Router
 The App Router follows a **file-based routing system**, where folders and files inside the `app/` directory define routes.
 
