@@ -194,8 +194,13 @@ As part of our commitment to accessibility as a non-profit organization to promo
 2. **Usage:**
   - Always use `Image` tag from `next/image` which is the most optimized image tag for Next.js project.
   - Embed the image link in `src` attribute.
-  - For background, add to the parent div's className `relative`, and use `next-background` for the image's className, which is a custom CSS class for background. More examples, please check: `app\[locale]\(Home)\_components\_introduction\Introduction.tsx`
+  - **Always** add `alt` attribute to the image for accessibility
+  - For main images that have to be in big size such as header background, you can use `priority` attribute so it can be loaded first and improve our web loading time.
+  - For background images, add to the parent div's className `relative`, and use `next-background` for the image's className, which is a custom CSS class for background. More examples, please check: `app\[locale]\(Home)\_components\_introduction\Introduction.tsx`
 
+3. **For more info and best practices, refer to the following links**:
+    - [Image and Font optimization](https://nextjs.org/learn/dashboard-app/optimizing-fonts-images)
+    
 ### Fonts
 1. **Font Usage:**
    - Use **only** fonts from `lib/ui/fonts`. They are Google font libraries suited for web development
@@ -203,6 +208,10 @@ As part of our commitment to accessibility as a non-profit organization to promo
      - Header font: [Tai Heritage Pro](https://fonts.google.com/specimen/Tai+Heritage+Pro)
      - Text font: [Roboto](https://fonts.google.com/specimen/Roboto)
    - We will use them as CSS variables (Please refer to "lib/ui/css/header.css" for more info)
+
+2. **For more info and best practices, refer to the following links**:
+    - [Image and Font optimization](https://nextjs.org/learn/dashboard-app/optimizing-fonts-images)
+    - [Use Next font as CSS variable](https://stackoverflow.com/questions/76832162/next-js-fonts-and-css-vars)
 
 ### CSS
 1. **CSS Optimization:**
@@ -212,6 +221,5 @@ As part of our commitment to accessibility as a non-profit organization to promo
       <img src="https://github.com/user-attachments/assets/e291e283-0238-43bf-bfc9-5b370d6303fa" heigh="600"> 
 
    - If you need a new group, please message me in our Discord chat so we can discuss.
-   - For more info and best practices, refer to the following links:
-     - [Image and Font optimization](https://nextjs.org/learn/dashboard-app/optimizing-fonts-images)
-     - [Use Next font as CSS variable](https://stackoverflow.com/questions/76832162/next-js-fonts-and-css-vars)
+
+2. For more info and best practices, refer to the following links:
