@@ -121,7 +121,7 @@ To contribute to the project, please follow these steps:
       1. Codeium (Have inline code suggestion and understand context, also component explanation and refactor)
       2. Supermaven (Have inline code suggestion and understand context, can input OpenAI token for 4o model)
       3. GitHub Copilot (Only chat suggestion)
-   - If you need OpenAI Token, please use Khai Hung's one here [**Credentials Doc**](https://docs.google.com/spreadsheets/d/1my1Zc9_Un7eTqTuCPq15j6l3JaTWjnjFYI3dSljMqXo/edit?usp=sharing) '
+   - If you need OpenAI Token, please use Khai Hung's one here [**Credentials Doc**](https://docs.google.com/spreadsheets/d/1my1Zc9_Un7eTqTuCPq15j6l3JaTWjnjFYI3dSljMqXo/edit?usp=sharing)
    - Please DO NOT use Copilot excessively and try to understand the code completely
  
 ---
@@ -150,7 +150,7 @@ As part of our commitment to accessibility as a non-profit organization to promo
    
 2. **Translation Workflow:**
 
-   a. **Embed translations in component:**
+   a. _Embed translations in component:_
    - For each new component, add translations by using `initTranslation` (server) or `useTranslation` (client) based on the component type.
    - Choose the correct namespaces/workspaces that the translations are located and define the translation key name. Read part b to know how to find the namespaces/workspaces (**Note**: we can specify more than one namespace/workspace).
      ```
@@ -161,7 +161,7 @@ As part of our commitment to accessibility as a non-profit organization to promo
    - Translation key name _**must follow**_ follow this rule: type-component, where type can be: header, button, description, etc. and component is the one where the translation is in. For example: `{t('button-introduction')}` is for button in the introduction part (**Note**: different workspaces/namespaces can have same name, so you have to choose the correct workspaces/namespaces).
    - Use [`i18nexus app`](https://app.i18nexus.com/) to centralize and manage translation strings. It provides automatic Google Translate to Vietnamese and French from English.
 
-   b. **Create new translations:**
+   b. _Create new translations:_
    - Choose correct namespace/workspace. For example, if you want to add a translation for a button in the home page, choose "homePage". If you add a new page/route, you can create a new namespace accordingly (if you don't know if you should create or not, please ask in our Discord chat).
 
      <img src="https://github.com/user-attachments/assets/b34bd646-d90a-42ab-b8d4-b0ca6dcc7b80" width="600">
@@ -192,11 +192,11 @@ As part of our commitment to accessibility as a non-profit organization to promo
      <img src="https://github.com/user-attachments/assets/0d17e259-6614-4821-ac23-e141e4a4f1cd" width="600"> 
 
 2. **Usage:**
-  - Always use `Image` tag from `next/image` which is the most optimized image tag for Next.js project.
-  - Embed the image link in `src` attribute.
-  - **Always** add `alt` attribute to the image for accessibility
-  - For main images that have to be in big size such as header background, you can use `priority` attribute so it can be loaded first and improve our web loading time.
-  - For background images, add to the parent div's className `relative`, and use `next-background` for the image's className, which is a custom CSS class for background. More examples, please check: `app\[locale]\(Home)\_components\_introduction\Introduction.tsx`
+   - Always use `Image` tag from `next/image` which is the most optimized image tag for Next.js project.
+   - Embed the image link in `src` attribute.
+   - **Always** add `alt` attribute to the image for accessibility
+   - For main images that have to be in big size such as header background, you can use `priority` attribute so it can be loaded first and improve our web loading time.
+   - For background images, add to the parent div's className `relative`, and use `next-background` for the image's className, which is a custom CSS class for background. More examples, please check: `app\[locale]\(Home)\_components\_introduction\Introduction.tsx`
 
 3. **For more info and best practices, refer to the following links**:
     - [Image and Font optimization](https://nextjs.org/learn/dashboard-app/optimizing-fonts-images)
