@@ -3,7 +3,16 @@
 ## Introduction
 The **Next.js App Router** introduces a new way of handling routing, rendering, and data fetching. It leverages **Server Components** by default while allowing **Client Components** when interactivity is needed. Understanding how these components work and when to use them is key to building high-performance applications.
 
-## Server Components vs. Client Components in App Router
+---
+
+## Table of Contents
+
+1. [Server Components vs. Client Components](#server-components-and-client-components-in-app-router)
+2. [Routing in Next.js App Router](#routing-in-nextjs-app-router)
+
+---
+
+## Server Components and Client Components in App Router
 
 ### Server Components (Default)
 Server Components are the default in the App Router. They run entirely on the server and return static HTML to the client, making them efficient for performance and SEO.
@@ -103,7 +112,7 @@ The App Router improves both performance and developer experience by offering:
 - Leverage **loading UI states** with React Suspense for better UX.
 
 ---
-# Routing in Next.js App Router
+# Routing in NextJS App Router
 The App Router follows a **file-based routing system**, where folders and files inside the `app/` directory define routes.
 
 ### Basic Routing
