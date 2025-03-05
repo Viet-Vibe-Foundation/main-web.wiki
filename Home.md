@@ -134,7 +134,7 @@ As part of our commitment to accessibility as a non-profit organization to promo
    - Use WAI-ARIA attributes for accessibility in all React components if possible.
    - Usually, we don't need to apply ARIA if the content is self-explained (for example button "Login"). However, if the element cannot be understood without a context or actually seeing (a Google icon that allows login with Google, loading spinner, any icons and their functionalities, etc.), then we have to add ARIA attributes
    - The most common ARIA attribute is "aria-label", which indicates the ARIA content for the elements. There are also "aria-current" (for indicating current page), "aria-sort" (for sorting table), etc. Please learn more about them and use them accordingly.  
-   - For more info and best practices, refer to the following links:
+2. **For more info and best practices, refer to the following links:**
      - [ARIA Attributes Guide](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA)
      - [React Accessibility Documentation](https://legacy.reactjs.org/docs/accessibility.html)
      - [Improving Accessibility in React](https://tusharkale.medium.com/improving-accessibility-in-react-fb48b553f10f)
