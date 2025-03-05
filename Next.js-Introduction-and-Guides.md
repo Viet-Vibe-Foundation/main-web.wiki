@@ -102,5 +102,56 @@ The App Router improves both performance and developer experience by offering:
 - Optimize API requests in Server Components to reduce client-side network calls.
 - Leverage **loading UI states** with React Suspense for better UX.
 
-## Conclusion
-The Next.js App Router makes full use of Server Components by default, reducing JavaScript overhead while allowing Client Components when needed for interactivity. Understanding when to use each type ensures a **fast**, **scalable**, and **maintainable** application architecture in Next.js.
+# Routing in Next.js App Router
+The App Router follows a **file-based routing system**, where folders and files inside the `app/` directory define routes.
+
+### Basic Routing
+- A file named `page.tsx` inside a folder acts as a route.
+- Nested folders create nested routes.
+
+**Example Structure:**
+```
+/app
+  ├── page.tsx  (Homepage - `/`)
+  ├── about
+  │   ├── page.tsx  (About Page - `/about`)
+  ├── blog
+  │   ├── page.tsx  (Blog Home - `/blog`)
+  │   ├── [slug]
+  │   │   ├── page.tsx  (Dynamic Blog - `/blog/:slug`)
+```
+
+### Dynamic Routing
+Dynamic routes are created using **square brackets**.
+
+**Example:**
+```tsx
+const BlogPost = ({ params }: { params: { slug: string } }) => {
+  return <h1>Blog Post: {params.slug}</h1>;
+};
+
+export default BlogPost;
+```
+
+## Layouts in Next.js App Router
+The `layout.tsx` file allows you to **share UI across multiple pages**, such as headers, sidebars, or footers.
+
+### Example Layout Usage
+```tsx
+const Layout = ({ children }: { children: React.ReactNode }) => {
+  return (
+    <div>
+      <header>My App Header</header>
+      <main>{children}</main>
+      <footer>My App Footer</footer>
+    </div>
+  );
+};
+
+export default Layout;
+```
+
+### Benefits of Layouts
+- Ensures consistent UI across multiple pages.
+- Improves performance by persisting shared components.
+- Allows nested layouts for modular designs.
