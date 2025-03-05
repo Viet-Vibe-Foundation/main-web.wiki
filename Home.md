@@ -12,9 +12,9 @@ Welcome to the Viet Vibe Foundation's main web project repository! This project 
 2. [Contributing to the Project](#contributing-to-the-project)
 3. [Environment Setup](#environment-setup)
 4. [Deployment Instructions](#deployment-instructions)
+5. [Domain and Database Configuration](#domain-and-database-configuration)
+7. [Extensions](#extensions)
 5. [React Coding for Accessibility](#react-coding-for-accessibility)
-6. [Domain and Database Configuration](#domain-and-database-configuration)
-7. [Code Formatting](#code-formatting)
 8. [Translation and Localization](#translation-and-localization)
 9. [Image, Font, and CSS Optimization](#image-font-and-css-optimization)
 
@@ -48,21 +48,25 @@ To contribute to the project, please follow these steps:
 
 3. **Pull Request:**
    - Make sure that all checks pass before submitting a pull request.
-   ![image](https://github.com/user-attachments/assets/30f67fa3-b284-4576-a23e-268f52368cc3)
+
+     <img src="https://github.com/user-attachments/assets/30f67fa3-b284-4576-a23e-268f52368cc3" width="600">
+
    - _**Always**_ check and test your code in the preview of at least one of the builds of Amplify and Vercel (preferably Amplify because we host our main web there)
+
    - Assign shiro102 as the reviewer for your pull request.
 
 ---
 
 ## Deployment Instructions
 
-1. **AWS Account:**
+1. **AWS Account (For production deployment and preview):**
    - **Account:** admin.tech@vietvibe.org
    - **Password:** Available in the [**Credentials Doc**](https://docs.google.com/spreadsheets/d/1my1Zc9_Un7eTqTuCPq15j6l3JaTWjnjFYI3dSljMqXo/edit?usp=sharing).
-
-2. **Production Site:**
    - The production site is automatically integrated with the GitHub `dev` branch and will update when changes are made.
    - **Production Site URL:** [https://www.vietvibe.org/](https://www.vietvibe.org/)
+
+2. **Vercel (For preview only):**
+   - **Account:** admin.tech@vietvibe.org (Ask Khai Hung for verification code)
 
 ---
 
@@ -114,8 +118,8 @@ To contribute to the project, please follow these steps:
 
 5. **AI Copilot:**
    - Some AI Copilots that are free and integrated in VS Code:
-      1. Supermaven (Have inline code suggestion and understand context, can input OpenAI token for 4o model)
-      2. Codeium (Have inline code suggestion and understand context)
+      1. Codeium (Have inline code suggestion and understand context, also component explanation and refactor)
+      2. Supermaven (Have inline code suggestion and understand context, can input OpenAI token for 4o model)
       3. GitHub Copilot (Only chat suggestion)
    - If you need OpenAI Token, please use Khai Hung's one here [**Credentials Doc**](https://docs.google.com/spreadsheets/d/1my1Zc9_Un7eTqTuCPq15j6l3JaTWjnjFYI3dSljMqXo/edit?usp=sharing) '
    - Please DO NOT use Copilot excessively and try to understand the code completely
@@ -145,12 +149,31 @@ As part of our commitment to accessibility as a non-profit organization to promo
    - Request an invitation to join the **VVF-Web** project in i18nexus if you don’t have access yet.
    
 2. **Translation Workflow:**
-   - For each new component, add translations by using `initTranslation` or `useTranslation` based on the component type.
-   - Use `i18nexus` to manage translation strings. It automatically translates to Vietnamese and French.
 
-   Steps for translations:
-   - Add new strings in English in **String Management**.
-   - Confirm translations in Vietnamese (French is optional).
+   a. **Embed translations in component:**
+   - For each new component, add translations by using `initTranslation` (server) or `useTranslation` (client) based on the component type.
+   - Choose the correct namespaces/workspaces that the translations are located and define the translation key name. Read part b to know how to find the namespaces/workspaces (**Note**: we can specify more than one namespace/workspace).
+     ```
+     const { t } = await initTranslation(locale, ['homePage', 'common'])
+     ...
+     <span>{t('content-copyRight')}</span>
+     ```
+   - Translation key name _**must follow**_ follow this rule: type-component, where type can be: header, button, description, etc. and component is the one where the translation is in. For example: `{t('button-introduction')}` is for button in the introduction part (**Note**: different workspaces/namespaces can have same name, so you have to choose the correct workspaces/namespaces).
+   - Use [`i18nexus app`](https://app.i18nexus.com/) to centralize and manage translation strings. It provides automatic Google Translate to Vietnamese and French from English.
+
+   b. **Create new translations:**
+   - Choose correct namespace/workspace. For example, if you want to add a translation for a button in the home page, choose "homePage". If you add a new page/route, you can create a new namespace accordingly (if you don't know if you should create or not, please ask in our Discord chat).
+
+     <img src="https://github.com/user-attachments/assets/b34bd646-d90a-42ab-b8d4-b0ca6dcc7b80" width="600">
+
+   - Add new English strings in **"String Management"**, the key will be the translation's name we define in part a.
+
+     <img src="https://github.com/user-attachments/assets/eceffa60-1b25-4845-a2ec-ed25300d0bb0" width="600">
+
+   - If you are Vietnamese, please help confirm the translations in Vietnamese after you create them in **"Translator View"** (French is optional).
+
+     <img src="https://github.com/user-attachments/assets/12379f95-cc4c-4776-a76e-1bf142dceed3" width="600">
+
    - Pull the changes locally using `i18nexus pull` or restart the dev server with `yarn dev`.
 
 ---
@@ -159,21 +182,36 @@ As part of our commitment to accessibility as a non-profit organization to promo
 
 ### Images
 1. **Storage:**
-   - All images should be stored in **Google Drive**.
-   - Embed images in the code using the format:
+   - All images should be stored in this [**Google Drive folder**](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing).
+   - Embed images in the code using the format below, where the `xxx` is the image ID, and `sz=w1000` is the image's width which can be changed accordingly. Please note that we will limit the image size to be _**less than**_ 1000(px) to ensure our web's speed and loading time (high-res images will cause burden when rendering the web).
      ```
-     https://drive.google.com/thumbnail?id=xxl&sz=w1000
+     https://drive.google.com/thumbnail?id=xxx&sz=w1000
      ```
-   - The `xxl` is the image ID, and `sz=w1000` ensures the image size is optimized.
+   - To find image ID, go to the [**Google Drive folder**](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing) > right-click on image > Open in new tab. The image id will be inside the URL between "/d/" and "/view". For example: `https://drive.google.com/file/d/1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU/view` -> id is 1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU
 
-2. **Font Usage:**
-   - Use **only ** fonts from `lib/ui/fonts`. They are Google font library suited for web development
+     <img src="https://github.com/user-attachments/assets/0d17e259-6614-4821-ac23-e141e4a4f1cd" width="600"> 
+
+2. **Usage:**
+  - Always use `Image` tag from `next/image` which is the most optimized image tag for Next.js project.
+  - Embed the image link in `src` attribute.
+  - For background, add to the parent div's className `relative`, and use `next-background` for the image's className, which is a custom CSS class for background. More examples, please check: `app\[locale]\(Home)\_components\_introduction\Introduction.tsx`
+
+### Fonts
+1. **Font Usage:**
+   - Use **only** fonts from `lib/ui/fonts`. They are Google font libraries suited for web development
    - There are two main fonts:
      - Header font: [Tai Heritage Pro](https://fonts.google.com/specimen/Tai+Heritage+Pro)
      - Text font: [Roboto](https://fonts.google.com/specimen/Roboto)
-   - We will use them using CSS variables (Please refer to "lib/ui/css/header.css" for more info)
+   - We will use them as CSS variables (Please refer to "lib/ui/css/header.css" for more info)
 
-3. **CSS Optimization:**
-   - Group related font and styling rules together in the CSS (in this folder "lib/ui/css").
-   - Check for existing styles before creating new ones to avoid duplication.
-![image](https://github.com/user-attachments/assets/e291e283-0238-43bf-bfc9-5b370d6303fa)
+### CSS
+1. **CSS Optimization:**
+   - Group related font and styling rules together in the CSS (in the folder `lib/ui/css`).
+   - _**Double check**_ for existing styles before creating new ones to avoid duplication.
+
+      <img src="https://github.com/user-attachments/assets/e291e283-0238-43bf-bfc9-5b370d6303fa" heigh="600"> 
+
+   - If you need a new group, please message me in our Discord chat so we can discuss.
+   - For more info and best practices, refer to the following links:
+     - [Image and Font optimization](https://nextjs.org/learn/dashboard-app/optimizing-fonts-images)
+     - [Use Next font as CSS variable](https://stackoverflow.com/questions/76832162/next-js-fonts-and-css-vars)
