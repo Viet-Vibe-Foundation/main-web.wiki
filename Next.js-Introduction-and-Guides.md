@@ -125,10 +125,53 @@ The App Router improves both performance and developer experience by offering:
 - Optimize API requests in Server Components to reduce client-side network calls.
 - Leverage **loading UI states** with React Suspense for better UX.
 
-## Use Cases (_**Important**_):
+## Use Cases
 
-1. Buttons:
-  - Using a `<Link>` component to wrap the button instead of using `onClick` attribute to avoid converting to client component
+1. **Buttons:**
+   - Use a `<Link>` component to wrap the button instead of using the `onClick` attribute to avoid converting it to a Client Component. This ensures the button remains a Server Component, improving performance.
+     ```tsx
+     import Link from 'next/link';
+
+     const ServerButton = () => {
+       return (
+         <Link href="/about">
+           <button>Go to About Page</button>
+         </Link>
+       );
+     };
+     ```
+2. **Conditional Rendering Based on Authentication:**
+   - If we need to show different UI based on authentication, instead of using `useState` and `useEffect`, use `auth()` from NextAuth or a similar server-side authentication function. For example: 
+
+     ❌ Client Component Approach (Less Efficient):
+
+     ```tsx
+     'use client';
+     import { useEffect, useState } from 'react';
+
+     const AuthStatus = () => {
+     const [isAuthenticated, setIsAuthenticated] = useState(false);
+
+     useEffect(() => {
+	 fetch('/api/auth')
+         .then((res) => res.json())
+         .then((data) => setIsAuthenticated(data.authenticated));
+      }, []);
+     return <p>{isAuthenticated ? 'Logged In' : 'Logged Out'}</p>;
+     };
+     ```
+
+     ✅ Server Component Approach (More Efficient):
+      ```tsx
+      import { auth } from '@/lib/auth';
+
+      const AuthStatus = async () => {
+       const session = await auth();
+       return <p>{session ? 'Logged In' : 'Logged Out'}</p>;
+      };
+
+     export default AuthStatus;
+     ```   
 ---
 # Routing in NextJS App Router
 The App Router follows a **file-based routing system**, where folders and files inside the `app/` directory define routes.
