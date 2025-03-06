@@ -9,15 +9,44 @@ Welcome to the Viet Vibe Foundation's main web project repository! This project 
 ## Table of Contents
 
 1. [Getting Started](#getting-started)
+   - [Cloning the Repository](#clone-the-repository)
+   - [Installation](#installation)
+   - [Environment Variables](#environment-variables)
 2. [Contributing to the Project](#contributing-to-the-project)
-3. [Environment Setup](#environment-setup)
-4. [Deployment Instructions](#deployment-instructions)
-5. [Project Folders Instructions](#project-folders-instructions)
-6. [Domain and Database Configuration](#domain-and-database-configuration)
-7. [Extensions](#extensions)
-8. [React Coding for Accessibility](#react-coding-for-accessibility)
-9. [Translation and Localization](#translation-and-localization)
-10. [Image, Font, and CSS Optimization](#image-font-and-css-optimization)
+   - [Requesting Invitation](#request-invitation)
+   - [Branching Strategy](#branching-strategy)
+   - [Pull Request Guidelines](#pull-request)
+3. [Deployment Instructions](#deployment-instructions)
+   - [AWS Account](#aws-account)
+   - [Vercel](#vercel)
+4. [Project Folders Instructions](#project-folders-instructions)
+   - [App](#app)
+   - [Components](#2-components)
+   - [Lib](#3-lib)
+   - [Locale](#4-locale)
+   - [Prisma](#5-prisma)
+   - [Public](#6-public)
+   - [Hooks](#7-hooks)
+5. [Domain and Database Configuration](#domain-and-database-configuration)
+   - [Zoho](#zoho-domain-configurations)
+   - [PostgreSQL (Neon Database)](#postgresql-neon-database)
+6. [Extensions](#extensions)
+   - [Prettier Formatter](#prettier-formatter-required)
+   - [Code Spell Checker](#code-spell-checker-required)
+   - [Tailwind CSS IntelliSense](#tailwind-css-intellisense-required)
+   - [Color Highlight](#color-highlight)
+   - [Custom CSS Class](#custom-css-class)
+   - [AI Copilot](#ai-copilot)
+7. [React Coding for Accessibility](#react-coding-for-accessibility)
+   - [WAI-ARIA Guidelines](#wai-aria-guidelines)
+   - [Accessibility Resources](#accessibility-resources)
+8. [Translation and Localization](#translation-and-localization)
+   - [i18nexus for Translation Management](#i18nexus-for-translation-management)
+   - [Translation Workflow](#translation-workflow)
+9. [Image, Font, and CSS Optimization](#image-font-and-css-optimization)
+    - [Images](#images)
+    - [Fonts](#fonts)
+    - [CSS](#css)
 
 ---
 
@@ -25,13 +54,13 @@ Welcome to the Viet Vibe Foundation's main web project repository! This project 
 
 To get started with the Viet Vibe Foundation web project, please follow the instructions below:
 
-1. **Clone the Repository:**
+ 1. ###**Clone the Repository:**
    - Make sure you clone the repository from the dev branch for development.
    
-2. **Installation:**
+ 2. ###**Installation:**
    - Follow the instructions in the README file for the environment's installation steps.
 
-3. **Environment Variables:**
+ 3. ###**Environment Variables:**
    - Make sure you have the necessary environment variables set up. These can be found in the [**Env Doc**](https://docs.google.com/spreadsheets/d/1HWzT14xOBQg8zwtJ3RfTpdCH8ENshvoSRAO7LeGP1IM/edit?usp=sharing) (only accessible to officers with a VVF Gmail account).
 
 ---
@@ -40,14 +69,14 @@ To get started with the Viet Vibe Foundation web project, please follow the inst
 
 To contribute to the project, please follow these steps:
 
-1. **Request Invitation:**
+ 1. ###**Request Invitation:**
    - If you are not yet a contributor, please ask Khai Hung for an invitation to the repository (through Discord dev channel or private message).
 
-2. **Branching Strategy:**
+ 2. ###**Branching Strategy:**
    - _**Always**_ clone the code from the dev branch to a new branch for development.
    - When your work is complete, make a pull request to the dev branch.
 
-3. **Pull Request:**
+ 3. ###**Pull Request:**
    - Make sure that all checks pass before submitting a pull request.
 
      <img src="https://github.com/user-attachments/assets/30f67fa3-b284-4576-a23e-268f52368cc3" width="600">
@@ -60,14 +89,16 @@ To contribute to the project, please follow these steps:
 
 ## Deployment Instructions
 
-1. **AWS Account (For production deployment and preview):**
+ 1. ###**AWS Account:**
    - **Account:** admin.tech@vietvibe.org
    - **Password:** Available in the [**Credentials Doc**](https://docs.google.com/spreadsheets/d/1my1Zc9_Un7eTqTuCPq15j6l3JaTWjnjFYI3dSljMqXo/edit?usp=sharing).
    - The production site is automatically integrated with the GitHub dev branch and will update when changes are made.
    - **Production Site URL:** [https://www.vietvibe.org/](https://www.vietvibe.org/)
+   - For production deployment and preview
 
-2. **Vercel (For preview only):**
+ 2. ###**Vercel:**
    - **Account:** admin.tech@vietvibe.org (Ask Khai Hung for verification code).
+   - For preview only
 
 ---
 ## Project Folders Instructions
@@ -77,11 +108,11 @@ The current project has 7 main folders: app, components, lib, locales, prisma, p
   <img src="https://github.com/user-attachments/assets/13bda48b-2aaf-4a86-8034-8e396d6936ff" width="600">
 
 Below are the functionalities of each folder:
-   1. **App**:
+   1. ### **App**:
       - Contains all the routings, the layouts and the front-end components of the website.
       - For more info about how the routing works, read here: [Next.js Introduction and Guides](https://github.com/Viet-Vibe-Foundation/main-web/wiki/Next.js-Introduction-and-Guides).
 
-   2. **Components**:
+   2. ### **Components**:
       - Contains all the reusable components of our website. Currently, we have 2 types: translator and ui components.
 
          a. __Translator__:
@@ -99,15 +130,15 @@ Below are the functionalities of each folder:
           - These are for displaying placeholder skeleton to the users before the images/text/data are loaded in our front-end.
           - They will be used in loading.tsx, which is placed on the same level as layout.tsx and page.tsx of any path.
 
-   3. **Lib**:
+   3. ### **Lib**:
       - Contains all the customized actions, database queries, utility functions, reusable types, reusable custom CSS classes and Zod schema (for data type validation).
       - Please take a look at all of them, especially **_ui/css_** folder to know the existing CSS class and utilize them for more organized and efficient development.
    
-   4. **Locale**:
+   4. ### **Locale**:
       - Contains all translation JSON files for different languages.
       - This will be managed by [i18 Nexus Dashboard](https://i18nexus.com/tutorials/nextjs/react-i18next) so do not change anything. For usage please refer to: [Translation and Localization](#translation-and-localization).
 
-   5. **Prisma**:
+   5. ### **Prisma**:
       - Contains the Prisma schema of our database and the migrations.
       - If you just start cloning the project or have any problem with the database, run:
 
@@ -115,11 +146,11 @@ Below are the functionalities of each folder:
         npx prisma migrate
         ```
 
-   6. **Public**:
+   6. ### **Public**:
       - Contains all the images or icons we want our website to access locally in the hosting server.
       - _**IMPORTANT:**_ This folder will _only_ be used for small icons and logos. For normal images please use Google Drive, further instructions read here: [Image, Font, and CSS Optimization](#image-font-and-css-optimization).
 
-   7. **Hooks**:
+   7. ### **Hooks**:
       - Contains all the custom hooks (e.g similar to useState, useEffect).
       - One _**important**_ hook is _useToast_, which can be used to display notification to users. Please utilize this hook instead of other notification functions.
    
@@ -144,24 +175,24 @@ Below are the functionalities of each folder:
 
 ## Extensions
 
-1. **Prettier Formatter _(Required)_:**
+ 1. ### **Prettier Formatter _(Required)_:**
    - We will use Prettier Formatter for code and CSS formatting to make them consistent.
    - In VS Code, go to Extensions → Search for "Prettier - Code Formatter".
    - Use the shortcut `Alt + Shift + F` to format the code (Please apply **every time** you finish developing any component).
 
-2. **Code Spell Checker _(Required)_:**
+ 2. ### **Code Spell Checker _(Required)_:**
    - A basic spell checker for codes and comments.
    - In VS Code, go to Extensions → Search for "Code Spell Checker".
 
-3. **Tailwind CSS IntelliSense _(Required)_:**
+ 3. ### **Tailwind CSS IntelliSense _(Required)_:**
    - Extension for autocompleting Tailwind CSS, display CSS info by hovering, etc.
    - In VS Code, go to Extensions → Search for "Tailwind CSS IntelliSense".
 
-3. **Color Highlight:**
+ 4. ### **Color Highlight:**
    - Useful extension to color any string that is RGB hex, helpful when you need to style component using CSS.
    - In VS Code, go to Extensions → Search for "Color Highlight".
 
-4. **Custom CSS Class:**
+ 5. ### **Custom CSS Class:**
 
    a. **CSS Peek**:
      - Allow you to navigate to custom CSS classes (note that CSS custom class will not display info on hover, and please refer to [CSS Section](#css) for more info on custom CSS classes).
@@ -171,7 +202,7 @@ Below are the functionalities of each folder:
      - Allow auto-complete custom CSS classes.
      - In VS Code, go to Extensions → Search for "IntelliSense for CSS class names in HTML".
 
-5. **AI Copilot:**
+ 6. ### **AI Copilot:**
    - Some AI Copilots that are free and integrated in VS Code:
       1. Codeium (Have inline code suggestion and understand context, also component explanation and refactor).
       2. Supermaven (Have inline code suggestion and understand context, can input OpenAI token for 4o model).
@@ -185,12 +216,12 @@ Below are the functionalities of each folder:
 
 As part of our commitment to accessibility as a non-profit organization to promote inclusivity, please ensure that all components use WAI-ARIA standards whenever possible. Below are some resources and guidelines:
 
-1. **WAI-ARIA Guidelines:**
+ 1. ### **WAI-ARIA Guidelines:**
    - Use WAI-ARIA attributes for accessibility in all React components if possible.
    - Usually, we don't need to apply ARIA if the content is self-explained (for example button "Login"). However, if the element cannot be understood without a context or actually seeing (a Google icon that allows login with Google, loading spinner, any icons and their functionalities, etc.), then we have to add ARIA attributes.
    - The most common ARIA attribute is "aria-label", which indicates the ARIA content for the elements. There are also "aria-current" (for indicating current page), "aria-sort" (for sorting table), etc. Please learn more about them and use them accordingly.  
 
-2. **For more info and best practices, refer to the following links:**
+ 2. ### **Accessibility Resources:**
      - [ARIA Attributes Guide](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA)
      - [React Accessibility Documentation](https://legacy.reactjs.org/docs/accessibility.html)
      - [Improving Accessibility in React](https://tusharkale.medium.com/improving-accessibility-in-react-fb48b553f10f)
@@ -201,10 +232,10 @@ As part of our commitment to accessibility as a non-profit organization to promo
 ## Translation and Localization
 
 ### i18nexus for Translation Management
-1. **Join the Project:**
+**Join the Project:**
    - Request an invitation to join the **VVF-Web** project in i18nexus if you don’t have access yet.
    
-2. **Translation Workflow:**
+### **Translation Workflow:**
 
    a. _Embed translations in component:_
    - For each new component, add translations by using `initTranslation` (server) or `useTranslation` (client) based on the component type.
