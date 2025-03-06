@@ -26,7 +26,7 @@ Welcome to the Viet Vibe Foundation's main web project repository! This project 
 To get started with the Viet Vibe Foundation web project, please follow the instructions below:
 
 1. **Clone the Repository:**
-   - Make sure you clone the repository from the `dev` branch for development.
+   - Make sure you clone the repository from the dev branch for development.
    
 2. **Installation:**
    - Follow the instructions in the README file for the environment's installation steps.
@@ -44,15 +44,15 @@ To contribute to the project, please follow these steps:
    - If you are not yet a contributor, please ask Khai Hung for an invitation to the repository (through Discord dev channel or private message).
 
 2. **Branching Strategy:**
-   - _**Always**_ clone the code from the `dev` branch to a new branch for development.
-   - When your work is complete, make a pull request to the `dev` branch.
+   - _**Always**_ clone the code from the dev branch to a new branch for development.
+   - When your work is complete, make a pull request to the dev branch.
 
 3. **Pull Request:**
    - Make sure that all checks pass before submitting a pull request.
 
      <img src="https://github.com/user-attachments/assets/30f67fa3-b284-4576-a23e-268f52368cc3" width="600">
 
-   - _**Always**_ check and test your code in the preview of at least one of the builds of Amplify and Vercel (preferably Amplify because we host our main web there)
+   - _**Always**_ check and test your code in the preview of at least one of the builds of Amplify and Vercel (preferably Amplify because we host our main web there).
 
    - Assign shiro102 as the reviewer for your pull request.
 
@@ -63,45 +63,78 @@ To contribute to the project, please follow these steps:
 1. **AWS Account (For production deployment and preview):**
    - **Account:** admin.tech@vietvibe.org
    - **Password:** Available in the [**Credentials Doc**](https://docs.google.com/spreadsheets/d/1my1Zc9_Un7eTqTuCPq15j6l3JaTWjnjFYI3dSljMqXo/edit?usp=sharing).
-   - The production site is automatically integrated with the GitHub `dev` branch and will update when changes are made.
+   - The production site is automatically integrated with the GitHub dev branch and will update when changes are made.
    - **Production Site URL:** [https://www.vietvibe.org/](https://www.vietvibe.org/)
 
 2. **Vercel (For preview only):**
-   - **Account:** admin.tech@vietvibe.org (Ask Khai Hung for verification code)
+   - **Account:** admin.tech@vietvibe.org (Ask Khai Hung for verification code).
 
 ---
 ## Project Folders Instructions
 
-The current project has 6 main folders: app, components, lib, locales, prisma and public
+The current project has 7 main folders: app, components, lib, locales, prisma, public and hooks.
 
   <img src="https://github.com/user-attachments/assets/13bda48b-2aaf-4a86-8034-8e396d6936ff" width="600">
 
 Below are the functionalities of each folder:
    1. **App**:
-      - Contains all the routings, the layouts and the front-end components of the website
-      - For more info about how the routing works, read here: [Next.js Introduction and Guides](https://github.com/Viet-Vibe-Foundation/main-web/wiki/Next.js-Introduction-and-Guides)
+      - Contains all the routings, the layouts and the front-end components of the website.
+      - For more info about how the routing works, read here: [Next.js Introduction and Guides](https://github.com/Viet-Vibe-Foundation/main-web/wiki/Next.js-Introduction-and-Guides).
 
    2. **Components**:
-      - Contains all the reusable components of our website. Currently, we have 2 types: `translator` and `ui` components
-         a. _Translator_:
-             - These are predefined components used for our language translation.
-             - To learn more about usage, please go to [Translation and Localization](#translation-and-localization)
-         b. __Ui **(Important)**__:
-             - All components here are reusable UI components which 
-     
+      - Contains all the reusable components of our website. Currently, we have 2 types: translator and ui components.
 
+         a. __Translator__:
+
+          - These are predefined components used for our language translation.
+          - To learn more about usage, please go to [Translation and Localization](#translation-and-localization).
+
+         b. __Ui **(Important)**__:
+
+          - All components here are reusable UI components from the [shadcn library](https://ui.shadcn.com/), which **_should_** be utilized instead of normal HTML ones (for example, buttons, forms, inputs, etc.). 
+          - For button, there are multiple variants that you can choose, please take a look at them and use by following syntax: `<Button variant="default">`.
+
+         c. __Loading Skeleton__:
+
+          - These are for displaying placeholder skeleton to the users before the images/text/data are loaded in our front-end.
+          - They will be used in loading.tsx, which is placed on the same level as layout.tsx and page.tsx of any path.
+
+   3. **Lib**:
+      - Contains all the customized actions, database queries, utility functions, reusable types, reusable custom CSS classes and Zod schema (for data type validation).
+      - Please take a look at all of them, especially **_ui/css_** folder to know the existing CSS class and utilize them for more organized and efficient development.
+   
+   4. **Locale**:
+      - Contains all translation JSON files for different languages.
+      - This will be managed by [i18 Nexus Dashboard](https://i18nexus.com/tutorials/nextjs/react-i18next) so do not change anything. For usage please refer to: [Translation and Localization](#translation-and-localization).
+
+   5. **Prisma**:
+      - Contains the Prisma schema of our database and the migrations.
+      - If you just start cloning the project or have any problem with the database, run:
+
+        ```
+        npx prisma migrate
+        ```
+
+   6. **Public**:
+      - Contains all the images or icons we want our website to access locally in the hosting server.
+      - _**IMPORTANT:**_ This folder will _only_ be used for small icons and logos. For normal images please use Google Drive, further instructions read here: [Image, Font, and CSS Optimization](#image-font-and-css-optimization).
+
+   7. **Hooks**:
+      - Contains all the custom hooks (e.g similar to useState, useEffect).
+      - One _**important**_ hook is _useToast_, which can be used to display notification to users. Please utilize this hook instead of other notification functions.
+   
 ---
 
 ## Domain and Database Configuration
 
 ### Zoho (Domain Configurations)
-1. **Account:** tech.zoho@vietvibe.org (User role)
+1. **Account:** tech.zoho@vietvibe.org (User role).
 2. **Password:** Available in [**Credentials Doc**](https://docs.google.com/spreadsheets/d/1my1Zc9_Un7eTqTuCPq15j6l3JaTWjnjFYI3dSljMqXo/edit?usp=sharing).
 3. **[Admin Console](https://mailadmin.zoho.com/cpanel/home.do)** for admin-level configurations.
-4. **[Mail Console](https://mail.zoho.com/)** for email receipt (we will _not use_ Zoho mail as we already have Google Workspace email )
+4. **[Mail Console](https://mail.zoho.com/)** for email receipt (we will _not use_ Zoho mail as we already have Google Workspace email).
 
 ### PostgreSQL (Neon Database)
-1. **Account:** admin.tech@vietvibe.org (Login via Google)
+1. **Account:** admin.tech@vietvibe.org (Login via Google).
 2. **Password:** Available in [**Credentials Doc**](https://docs.google.com/spreadsheets/d/1my1Zc9_Un7eTqTuCPq15j6l3JaTWjnjFYI3dSljMqXo/edit?usp=sharing).
 3. **Connection Strings:** Available in [**Env Doc**](https://docs.google.com/spreadsheets/d/1HWzT14xOBQg8zwtJ3RfTpdCH8ENshvoSRAO7LeGP1IM/edit?usp=sharing).
 4. **To access the database in local:**
@@ -112,12 +145,12 @@ Below are the functionalities of each folder:
 ## Extensions
 
 1. **Prettier Formatter _(Required)_:**
-   - We will use Prettier Formatter for code and CSS formatting to make them consistent
+   - We will use Prettier Formatter for code and CSS formatting to make them consistent.
    - In VS Code, go to Extensions → Search for "Prettier - Code Formatter".
    - Use the shortcut `Alt + Shift + F` to format the code (Please apply **every time** you finish developing any component).
 
 2. **Code Spell Checker _(Required)_:**
-   - A basic spell checker for codes and comments
+   - A basic spell checker for codes and comments.
    - In VS Code, go to Extensions → Search for "Code Spell Checker".
 
 3. **Tailwind CSS IntelliSense _(Required)_:**
@@ -125,26 +158,26 @@ Below are the functionalities of each folder:
    - In VS Code, go to Extensions → Search for "Tailwind CSS IntelliSense".
 
 3. **Color Highlight:**
-   - Useful extension to color any string that is RGB hex, helpful when you need to style component using CSS
+   - Useful extension to color any string that is RGB hex, helpful when you need to style component using CSS.
    - In VS Code, go to Extensions → Search for "Color Highlight".
 
 4. **Custom CSS Class:**
 
    a. **CSS Peek**:
-     - Allow you to navigate to custom CSS classes (note that CSS custom class will not display info on hover, and please refer to [CSS Section](##CSS) for more info on custom CSS classes)
+     - Allow you to navigate to custom CSS classes (note that CSS custom class will not display info on hover, and please refer to [CSS Section](#css) for more info on custom CSS classes).
      - In VS Code, go to Extensions → Search for "CSS Peek".
 
    b. **IntelliSense for CSS class names in HTML:**
-     - Allow auto-complete custom CSS classes
+     - Allow auto-complete custom CSS classes.
      - In VS Code, go to Extensions → Search for "IntelliSense for CSS class names in HTML".
 
 5. **AI Copilot:**
    - Some AI Copilots that are free and integrated in VS Code:
-      1. Codeium (Have inline code suggestion and understand context, also component explanation and refactor)
-      2. Supermaven (Have inline code suggestion and understand context, can input OpenAI token for 4o model)
-      3. GitHub Copilot (Only chat suggestion)
-   - If you need OpenAI Token, please use Khai Hung's one here [**Credentials Doc**](https://docs.google.com/spreadsheets/d/1my1Zc9_Un7eTqTuCPq15j6l3JaTWjnjFYI3dSljMqXo/edit?usp=sharing)
-   - Please DO NOT use Copilot excessively and try to understand the code completely
+      1. Codeium (Have inline code suggestion and understand context, also component explanation and refactor).
+      2. Supermaven (Have inline code suggestion and understand context, can input OpenAI token for 4o model).
+      3. GitHub Copilot (Only chat suggestion).
+   - If you need OpenAI Token, please use Khai Hung's one here [**Credentials Doc**](https://docs.google.com/spreadsheets/d/1my1Zc9_Un7eTqTuCPq15j6l3JaTWjnjFYI3dSljMqXo/edit?usp=sharing).
+   - Please DO NOT use Copilot excessively and try to understand the code completely.
  
 ---
 
@@ -154,8 +187,9 @@ As part of our commitment to accessibility as a non-profit organization to promo
 
 1. **WAI-ARIA Guidelines:**
    - Use WAI-ARIA attributes for accessibility in all React components if possible.
-   - Usually, we don't need to apply ARIA if the content is self-explained (for example button "Login"). However, if the element cannot be understood without a context or actually seeing (a Google icon that allows login with Google, loading spinner, any icons and their functionalities, etc.), then we have to add ARIA attributes
+   - Usually, we don't need to apply ARIA if the content is self-explained (for example button "Login"). However, if the element cannot be understood without a context or actually seeing (a Google icon that allows login with Google, loading spinner, any icons and their functionalities, etc.), then we have to add ARIA attributes.
    - The most common ARIA attribute is "aria-label", which indicates the ARIA content for the elements. There are also "aria-current" (for indicating current page), "aria-sort" (for sorting table), etc. Please learn more about them and use them accordingly.  
+
 2. **For more info and best practices, refer to the following links:**
      - [ARIA Attributes Guide](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA)
      - [React Accessibility Documentation](https://legacy.reactjs.org/docs/accessibility.html)
@@ -175,13 +209,15 @@ As part of our commitment to accessibility as a non-profit organization to promo
    a. _Embed translations in component:_
    - For each new component, add translations by using `initTranslation` (server) or `useTranslation` (client) based on the component type.
    - Choose the correct namespaces/workspaces that the translations are located and define the translation key name. Read part b to know how to find the namespaces/workspaces (**Note**: we can specify more than one namespace/workspace).
-     ```
+     
+     ```javascript
      const { t } = await initTranslation(locale, ['homePage', 'common'])
      ...
      <span>{t('content-copyRight')}</span>
      ```
-   - Translation key name _**must follow**_ follow this rule: type-component, where type can be: header, button, description, etc. and component is the one where the translation is in. For example: `{t('button-introduction')}` is for button in the introduction part (**Note**: different workspaces/namespaces can have same name, so you have to choose the correct workspaces/namespaces).
-   - Use [`i18nexus app`](https://app.i18nexus.com/) to centralize and manage translation strings. It provides automatic Google Translate to Vietnamese and French from English.
+
+   - Translation key name _**must follow**_ this rule: `type-component`, where type can be: header, button, description, etc. and component is the one where the translation is in. For example: `{t('button-introduction')}` is for button in the introduction part (**Note**: different workspaces/namespaces can have same name, so you have to choose the correct workspaces/namespaces).
+   - Use [i18nexus app](https://app.i18nexus.com/) to centralize and manage translation strings. It provides automatic Google Translate to Vietnamese and French from English.
 
    b. _Create new translations:_
    - Choose correct namespace/workspace. For example, if you want to add a translation for a button in the home page, choose "homePage". If you add a new page/route, you can create a new namespace accordingly (if you don't know if you should create or not, please ask in our Discord chat).
@@ -206,32 +242,34 @@ As part of our commitment to accessibility as a non-profit organization to promo
 1. **Storage:**
    - All images should be stored in this [**Google Drive folder**](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing).
    - Embed images in the code using the format below, where the `xxx` is the image ID, and `sz=w1000` is the image's width which can be changed accordingly. Please note that we will limit the image size to be _**less than**_ 1000(px) to ensure our web's speed and loading time (high-res images will cause burden when rendering the web).
+     
      ```
      https://drive.google.com/thumbnail?id=xxx&sz=w1000
      ```
-   - To find image ID, go to the [**Google Drive folder**](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing) > right-click on image > Open in new tab. The image id will be inside the URL between "/d/" and "/view". For example: `https://drive.google.com/file/d/1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU/view` -> id is 1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU
+
+   - To find image ID, go to the [**Google Drive folder**](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing) > right-click on image > Open in new tab. The image id will be inside the URL between "/d/" and "/view". For example: `https://drive.google.com/file/d/1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU/view` -> id is `1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU`.
 
      <img src="https://github.com/user-attachments/assets/0d17e259-6614-4821-ac23-e141e4a4f1cd" width="600"> 
 
 2. **Usage:**
    - Always use `Image` tag from `next/image` which is the most optimized image tag for Next.js project.
    - Embed the image link in `src` attribute.
-   - **Always** add `alt` attribute to the image for accessibility
+   - **Always** add `alt` attribute to the image for accessibility.
    - For main images that have to be in big size such as header background, you can use `priority` attribute so it can be loaded first and improve our web loading time.
-   - For background images, add to the parent div's className `relative`, and use `next-background` for the image's className, which is a custom CSS class for background. More examples, please check: `app\[locale]\(Home)\_components\_introduction\Introduction.tsx`
+   - For background images, add to the parent div's className `relative`, and use `next-background` for the image's className, which is a custom CSS class for background. More examples, please check: `app\[locale]\(Home)\_components\_introduction\Introduction.tsx`.
 
-3. **For more info and best practices, refer to the following links**:
+3. **For more info and best practices, refer to the following links:**
     - [Image and Font optimization](https://nextjs.org/learn/dashboard-app/optimizing-fonts-images)
     
 ### Fonts
 1. **Font Usage:**
-   - Use **only** fonts from `lib/ui/fonts`. They are Google font libraries suited for web development
+   - Use **only** fonts from `lib/ui/fonts`. They are Google font libraries suited for web development.
    - There are two main fonts:
      - Header font: [Tai Heritage Pro](https://fonts.google.com/specimen/Tai+Heritage+Pro)
      - Text font: [Roboto](https://fonts.google.com/specimen/Roboto)
-   - We will use them as CSS variables (Please refer to "lib/ui/css/header.css" for more info)
+   - We will use them as CSS variables (Please refer to `lib/ui/css/header.css` for more info).
 
-2. **For more info and best practices, refer to the following links**:
+2. **For more info and best practices, refer to the following links:**
     - [Image and Font optimization](https://nextjs.org/learn/dashboard-app/optimizing-fonts-images)
     - [Use Next font as CSS variable](https://stackoverflow.com/questions/76832162/next-js-fonts-and-css-vars)
 
@@ -243,5 +281,3 @@ As part of our commitment to accessibility as a non-profit organization to promo
       <img src="https://github.com/user-attachments/assets/e291e283-0238-43bf-bfc9-5b370d6303fa" heigh="600"> 
 
    - If you need a new group, please message me in our Discord chat so we can discuss.
-
-2. For more info and best practices, refer to the following links:
