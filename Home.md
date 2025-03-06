@@ -12,11 +12,12 @@ Welcome to the Viet Vibe Foundation's main web project repository! This project 
 2. [Contributing to the Project](#contributing-to-the-project)
 3. [Environment Setup](#environment-setup)
 4. [Deployment Instructions](#deployment-instructions)
-5. [Domain and Database Configuration](#domain-and-database-configuration)
+5. [Project Folders Instructions](#project-folders-instructions)
+6. [Domain and Database Configuration](#domain-and-database-configuration)
 7. [Extensions](#extensions)
-5. [React Coding for Accessibility](#react-coding-for-accessibility)
-8. [Translation and Localization](#translation-and-localization)
-9. [Image, Font, and CSS Optimization](#image-font-and-css-optimization)
+8. [React Coding for Accessibility](#react-coding-for-accessibility)
+9. [Translation and Localization](#translation-and-localization)
+10. [Image, Font, and CSS Optimization](#image-font-and-css-optimization)
 
 ---
 
@@ -67,6 +68,27 @@ To contribute to the project, please follow these steps:
 
 2. **Vercel (For preview only):**
    - **Account:** admin.tech@vietvibe.org (Ask Khai Hung for verification code)
+
+---
+## Project Folders Instructions
+
+The current project has 6 main folders: app, components, lib, locales, prisma and public
+
+  <img src="https://github.com/user-attachments/assets/13bda48b-2aaf-4a86-8034-8e396d6936ff" width="600">
+
+Below are the functionalities of each folder:
+   1. **App**:
+      - Contains all the routings, the layouts and the front-end components of the website
+      - For more info about how the routing works, read here: [Next.js Introduction and Guides](https://github.com/Viet-Vibe-Foundation/main-web/wiki/Next.js-Introduction-and-Guides)
+
+   2. **Components**:
+      - Contains all the reusable components of our website. Currently, we have 2 types: `translator` and `ui` components
+         a. _Translator_:
+             - These are predefined components used for our language translation.
+             - To learn more about usage, please go to [Translation and Localization](#translation-and-localization)
+         b. __Ui **(Important)**__:
+             - All components here are reusable UI components which 
+     
 
 ---
 
