@@ -21,12 +21,12 @@ Welcome to the Viet Vibe Foundation's main web project repository! This project 
    - [Vercel](#vercel)
 4. [Project Folders Instructions](#project-folders-instructions)
    - [App](#app)
-   - [Components](#2-components)
-   - [Lib](#3-lib)
-   - [Locale](#4-locale)
-   - [Prisma](#5-prisma)
-   - [Public](#6-public)
-   - [Hooks](#7-hooks)
+   - [Components](#components)
+   - [Lib](#lib)
+   - [Locale](#locale)
+   - [Prisma](#prisma)
+   - [Public](#public)
+   - [Hooks](#hooks)
 5. [Domain and Database Configuration](#domain-and-database-configuration)
    - [Zoho](#zoho-domain-configurations)
    - [PostgreSQL (Neon Database)](#postgresql-neon-database)
@@ -54,10 +54,10 @@ Welcome to the Viet Vibe Foundation's main web project repository! This project 
 
 To get started with the Viet Vibe Foundation web project, please follow the instructions below:
 
- 1. ###**Clone the Repository:**
+ 1. ### **Clone the Repository:**
    - Make sure you clone the repository from the dev branch for development.
    
- 2. ###**Installation:**
+ 2. ### **Installation:**
    - Follow the instructions in the README file for the environment's installation steps.
 
  3. ###**Environment Variables:**
@@ -69,14 +69,14 @@ To get started with the Viet Vibe Foundation web project, please follow the inst
 
 To contribute to the project, please follow these steps:
 
- 1. ###**Request Invitation:**
+ 1. ### **Request Invitation:**
    - If you are not yet a contributor, please ask Khai Hung for an invitation to the repository (through Discord dev channel or private message).
 
- 2. ###**Branching Strategy:**
+ 2. ### **Branching Strategy:**
    - _**Always**_ clone the code from the dev branch to a new branch for development.
    - When your work is complete, make a pull request to the dev branch.
 
- 3. ###**Pull Request:**
+ 3. ### **Pull Request:**
    - Make sure that all checks pass before submitting a pull request.
 
      <img src="https://github.com/user-attachments/assets/30f67fa3-b284-4576-a23e-268f52368cc3" width="600">
@@ -89,14 +89,14 @@ To contribute to the project, please follow these steps:
 
 ## Deployment Instructions
 
- 1. ###**AWS Account:**
+ 1. ### **AWS Account:**
    - **Account:** admin.tech@vietvibe.org
    - **Password:** Available in the [**Credentials Doc**](https://docs.google.com/spreadsheets/d/1my1Zc9_Un7eTqTuCPq15j6l3JaTWjnjFYI3dSljMqXo/edit?usp=sharing).
    - The production site is automatically integrated with the GitHub dev branch and will update when changes are made.
    - **Production Site URL:** [https://www.vietvibe.org/](https://www.vietvibe.org/)
    - For production deployment and preview
 
- 2. ###**Vercel:**
+ 2. ### **Vercel:**
    - **Account:** admin.tech@vietvibe.org (Ask Khai Hung for verification code).
    - For preview only
 
