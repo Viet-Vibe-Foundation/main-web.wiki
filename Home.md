@@ -204,8 +204,8 @@ Below are the functionalities of each folder:
 
  6. ### **AI Copilot:**
    - Some AI Copilots that are free and integrated in VS Code:
-      1. Codeium (Have inline code suggestion and understand context, also component explanation and refactor).
-      2. Supermaven (Have inline code suggestion and understand context, can input OpenAI token for 4o model).
+      1. Supermaven (Have inline code suggestion and understand context, can input OpenAI token for 4o model, fast).
+      2. Codeium (Have inline code suggestions and understand context, as well as component explanation and refactoring, slow). 
       3. GitHub Copilot (Only chat suggestion).
    - If you need OpenAI Token, please use Khai Hung's one here [**Credentials Doc**](https://docs.google.com/spreadsheets/d/1my1Zc9_Un7eTqTuCPq15j6l3JaTWjnjFYI3dSljMqXo/edit?usp=sharing).
    - Please DO NOT use Copilot excessively and try to understand the code completely.
