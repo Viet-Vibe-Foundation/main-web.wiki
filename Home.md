@@ -309,6 +309,18 @@ As part of our commitment to accessibility as a non-profit organization to promo
    - Group related font and styling rules together in the CSS (in the folder `lib/ui/css`).
    - _**Double check**_ for existing styles before creating new ones to avoid duplication.
 
-      <img src="https://github.com/user-attachments/assets/e291e283-0238-43bf-bfc9-5b370d6303fa" heigh="600"> 
+      <img src="https://github.com/user-attachments/assets/e291e283-0238-43bf-bfc9-5b370d6303fa" height="500"> 
 
    - If you need a new group, please message me in our Discord chat so we can discuss.
+
+2. **Global CSS Variable and Global Tailwind CSS Class:**
+   - All global CSS variables such as bg colors, text colors, etc. are stored in `lib\ui\css\globals.css` and `tailwind.config.ts`
+   - In global.css, we define CSS variables that will be used in `tailwind.config.ts`
+
+      <img src="https://github.com/user-attachments/assets/778fcdd4-5567-44a7-b9ec-684f13d96d44" height="500"> 
+
+   - In `tailwind.config.ts`, we define global Tailwind CSS classes that can be used everywhere in our code. The syntax will be [TailwindClass]-[mainCategory]-[variant]. For example: bg-bgColor (for default variant) or text-textColor-brand or border-bgColor-brandLight
+
+      <img src="https://github.com/user-attachments/assets/b5e35f21-4445-46ac-9015-3e4a1b02d96c" height="500"> 
+
+   - **_DO NOT_** use custom color/RGB hex if it can be found in our Global Tailwind CSS Class. This will help our color and design more consistent.
