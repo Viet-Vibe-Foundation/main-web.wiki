@@ -8,6 +8,14 @@ Welcome to the Viet Vibe Foundation's main web project repository! This project 
 
 ## Table of Contents
 
+<details>
+<summary> Editors/Media Guide & Other Pages </summary>
+
+- [Media Editors Content Creators Ultimate Guide](https://github.com/Viet-Vibe-Foundation/main-web/wiki/Media-Editors-Content-Creators-Ultimate-Guide)
+
+- [Next.js App Router Server and Client Components Intro](https://github.com/Viet-Vibe-Foundation/main-web/wiki/Next.js-Introduction-and-Guides)
+</details>
+
 <details open>
 <summary>Developers Guides and Conventions</summary>
 
@@ -50,11 +58,6 @@ Welcome to the Viet Vibe Foundation's main web project repository! This project 
     - [Images](#images)
     - [Fonts](#fonts)
     - [CSS](#css)
-</details>
-
-<details open>
-<summary>Editors Guides</summary>
-
 </details>
 
 ---
