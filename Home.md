@@ -8,6 +8,9 @@ Welcome to the Viet Vibe Foundation's main web project repository! This project 
 
 ## Table of Contents
 
+<details open>
+<summary>Developers Guides and Conventions</summary>
+
 1. [Getting Started](#getting-started)
    - [Cloning the Repository](#clone-the-repository)
    - [Installation](#installation)
@@ -47,6 +50,12 @@ Welcome to the Viet Vibe Foundation's main web project repository! This project 
     - [Images](#images)
     - [Fonts](#fonts)
     - [CSS](#css)
+</details>
+
+<details open>
+<summary>Editors Guides</summary>
+
+</details>
 
 ---
 
