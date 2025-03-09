@@ -336,3 +336,6 @@ As part of our commitment to accessibility as a non-profit organization to promo
       <img src="https://github.com/user-attachments/assets/b5e35f21-4445-46ac-9015-3e4a1b02d96c" height="500"> 
 
    - **_DO NOT_** use custom color/RGB hex if it can be found in our Global Tailwind CSS Class. This will help our color and design more consistent.
+
+   - CSS and Tailwind Resources:
+      - [What is Tailwind @layer?](https://bloggie.io/@kinopyo/organize-your-css-in-the-tailwind-style-with-layer-directive)
