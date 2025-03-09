@@ -93,6 +93,7 @@ To edit a post:
 
          <img src="https://github.com/user-attachments/assets/4f39203c-bd9a-466e-a5ba-41fbd25ad46a" height="25">
        - For Google Drive: 
+          - Always set the permission for the image to "Anyone with the link" > "Viewer" 
           - Use the format below, where the `xxx` is the image ID, and `sz=w1000` is the image's width which can be changed accordingly
           ```
           https://drive.google.com/thumbnail?id=xxx&sz=w1000
@@ -187,6 +188,7 @@ To edit an event:
 
          <img src="https://github.com/user-attachments/assets/4f39203c-bd9a-466e-a5ba-41fbd25ad46a" height="25">
        - For Google Drive: 
+          - Always set the permission for the image to "Anyone with the link" > "Viewer"
           - Use the format below, where the `xxx` is the image ID, and `sz=w1000` is the image's width which can be changed accordingly:
           ```
           https://drive.google.com/thumbnail?id=xxx&sz=w1000
