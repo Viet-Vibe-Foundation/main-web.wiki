@@ -39,6 +39,7 @@ Welcome to the Viet Vibe Foundation's main web project repository! This project 
    - [Public](#public)
    - [Hooks](#hooks)
 5. [Domain and Database Configuration](#domain-and-database-configuration)
+   - [Database Schema](#database-schema)
    - [Zoho](#zoho-domain-configurations)
    - [PostgreSQL (Neon Database)](#postgresql-neon-database)
 6. [Extensions](#extensions)
@@ -169,6 +170,10 @@ Below are the functionalities of each folder:
 ---
 
 ## Domain and Database Configuration
+
+### Database Schema
+
+<img src="https://github.com/user-attachments/assets/8b375fce-82a8-41fb-846e-601572e77d46" width="900">
 
 ### Zoho (Domain Configurations)
 1. **Account:** tech.zoho@vietvibe.org (User role).
