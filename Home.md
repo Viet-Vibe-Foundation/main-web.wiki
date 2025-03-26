@@ -59,6 +59,8 @@ Welcome to the Viet Vibe Foundation's main web project repository! This project 
     - [Images](#images)
     - [Fonts](#fonts)
     - [CSS](#css)
+10. [API](#api)
+    - [Query Endpoints](#query-endpoints)
 </details>
 
 ---
@@ -344,3 +346,11 @@ As part of our commitment to accessibility as a non-profit organization to promo
 
    - CSS and Tailwind Resources:
       - [What is Tailwind @layer?](https://bloggie.io/@kinopyo/organize-your-css-in-the-tailwind-style-with-layer-directive)
+
+---
+
+## API
+
+### Query Endpoints
+- Always query the GET endpoint in server components in order to protect our endpoint 
+- For other endpoints such as POST, PUT, etc. always protect them by checking the user login status and the role accordingly
