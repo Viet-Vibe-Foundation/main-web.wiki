@@ -83,7 +83,7 @@ To edit a post:
 ### b. Post Important Tips:
   1. To insert images, you can use the image's URL
   2. _**Important:**_:
-     - For image URLs, currently, we only accept images from two sources: [Unsplash](https://unsplash.com/s/photos/tennis) and [Google Drive](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing):
+     - For image URLs, currently, we only accept images from two sources: [Unsplash](https://unsplash.com/s/photos/tennis) and [Google Drive](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing) (for more sources, please contact dev team):
        - For Google Drive: 
           - Please upload the images [here](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing)
           - Use the format below, where the `xxx` is the image ID, and `sz=w1000` is the image's width which can be changed accordingly
