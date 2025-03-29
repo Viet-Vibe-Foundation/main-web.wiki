@@ -81,27 +81,24 @@ To edit a post:
 - Once published, the post will appear on the website
 
 ### b. Post Important Tips:
-  1. To insert image, you can copy and paste directly into the editor
-  2. _**Important:**_ all images must be **resized** before using for website's efficiency, ideally:
-     - The width should be less than 800 (no more than 1000) 
-     - The size of the image should be less than 200KB. 
-       - You can use the default photo editor of Windows to scale the image down
-
-       <img src="https://github.com/user-attachments/assets/a881ba32-6ef9-4ce9-8a7e-50154966ce14" width="600">
-     - For images URL (for post or event cover), currently we only accept images from two sources: https://unsplash.com/s/photos/tennis and Google Drive:
-       - For Unsplash: You can edit "?w=xxxx" to get the xxxx width in pixels
-
-         <img src="https://github.com/user-attachments/assets/4f39203c-bd9a-466e-a5ba-41fbd25ad46a" height="25">
+  1. To insert images, you can use the image's URL
+  2. _**Important:**_:
+     - For image URLs, currently, we only accept images from two sources: [Unsplash](https://unsplash.com/s/photos/tennis) and [Google Drive](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing):
        - For Google Drive: 
-          - Always set the permission for the image to "Anyone with the link" > "Viewer" 
+          - Please upload the images [here](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing)
           - Use the format below, where the `xxx` is the image ID, and `sz=w1000` is the image's width which can be changed accordingly
           ```
           https://drive.google.com/thumbnail?id=xxx&sz=w1000
           ```
-
           - To find image ID, go to the [**Google Drive folder**](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing) > right-click on image > Open in new tab. The image id will be inside the URL between "/d/" and "/view". For example: `https://drive.google.com/file/d/1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU/view` -> id is `1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU`.
 
              <img src="https://github.com/user-attachments/assets/0d17e259-6614-4821-ac23-e141e4a4f1cd" width="600"> 
+
+       - For Unsplash: You can edit "?w=xxxx" to get the xxxx width in pixels
+
+         <img src="https://github.com/user-attachments/assets/4f39203c-bd9a-466e-a5ba-41fbd25ad46a" height="25">
+
+
   3. You can align images/texts using these 2 buttons in the editor tool: <img src="https://github.com/user-attachments/assets/84cf7b1d-b256-4741-9108-9e6f68401bfb" width="50"> (Tab or Space button will not work)
 
 
@@ -176,29 +173,8 @@ To edit an event:
 - Once published, the event will appear on the website
 
 ### b. Event Important Tips:
-  1. To insert image, you can copy and paste directly into the editor.
-  2. _**Important:**_ all images must be **resized** before using for website's efficiency, ideally:
-     - The width should be less than 800 (no more than 1000).
-     - The size of the image should be less than 200KB. 
-       - You can use the default photo editor of Windows to scale the image down:
-
-       <img src="https://github.com/user-attachments/assets/a881ba32-6ef9-4ce9-8a7e-50154966ce14" width="600">
-     - For images URL (for post or event cover), currently we only accept images from two sources: https://unsplash.com/s/photos/tennis and Google Drive:
-       - For Unsplash: You can edit "?w=xxxx" to get the xxxx width in pixels:
-
-         <img src="https://github.com/user-attachments/assets/4f39203c-bd9a-466e-a5ba-41fbd25ad46a" height="25">
-       - For Google Drive: 
-          - Always set the permission for the image to "Anyone with the link" > "Viewer"
-          - Use the format below, where the `xxx` is the image ID, and `sz=w1000` is the image's width which can be changed accordingly:
-          ```
-          https://drive.google.com/thumbnail?id=xxx&sz=w1000
-          ```
-
-          - To find image ID, go to the [**Google Drive folder**](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing) > right-click on image > Open in new tab. The image id will be inside the URL between "/d/" and "/view". For example: `https://drive.google.com/file/d/1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU/view` -> id is `1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU`.
-
-             <img src="https://github.com/user-attachments/assets/0d17e259-6614-4821-ac23-e141e4a4f1cd" width="600"> 
-  3. You can align images/texts using these 2 buttons in the editor tool: <img src="https://github.com/user-attachments/assets/84cf7b1d-b256-4741-9108-9e6f68401bfb" width="50"> (Tab or Space button will not work)
-  4. To choose an event host, they have to have an account with Instructor/Host role, if you don't see him/her please report to the dev team.
+  1. All tips in [Post Important Tips](#b-post-important-tips).
+  2. To choose an event host, they have to have an account with Instructor/Host role, if you don't see him/her please report to the dev team.
 
 ### c. Publishing or Deleting an Event
 
