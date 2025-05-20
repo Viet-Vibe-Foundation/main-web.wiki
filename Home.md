@@ -189,7 +189,9 @@ Below are the functionalities of each folder:
 3. **Connection Strings:** Available in [**Env Doc**](https://docs.google.com/spreadsheets/d/1HWzT14xOBQg8zwtJ3RfTpdCH8ENshvoSRAO7LeGP1IM/edit?usp=sharing).
 4. **To access the database in local:**
    - Run `npx prisma studio` after ensuring the connection strings are in `.env`.
-
+5. To upload db changes, you can use either:
+   - `npx prisma migrate dev` for most of the time, but **only** when it does not cause the database's deletion (please check carefully). When run, give a meaningful name for the migration.  
+   - `npx prisma db push` if migrate dev does not work
 ---
 
 ## Extensions
