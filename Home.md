@@ -177,8 +177,9 @@ Below are the functionalities of each folder:
 
 ### Database Schema
 
-<img src="https://github.com/user-attachments/assets/8b375fce-82a8-41fb-846e-601572e77d46" width="900">
+<img src="https://drive.google.com/thumbnail?id=11XpWec4Qyf8rZ_yPYDUcqMiRbNwOoY10&sz=w3000" width="3000">
 
+Link to UML: [Click here](https://app.eraser.io/workspace/nOkoZHrVDCxuiehmKd4I?origin=share)
 ### Zoho (Domain Configurations)
 1. **Account:** tech.zoho@vietvibe.org (User role).
 2. **Password:** Available in [**Credentials Doc**](https://docs.google.com/spreadsheets/d/1my1Zc9_Un7eTqTuCPq15j6l3JaTWjnjFYI3dSljMqXo/edit?usp=sharing).
