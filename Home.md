@@ -364,4 +364,4 @@ As part of our commitment to accessibility as a non-profit organization to promo
 ## Stripe
 
 ### Stripe Documents
-- Please read: [[Stripe Integration Documentation](https://github.com/Viet-Vibe-Foundation/main-web/wiki/Stripe-Integration-Documentation)](https://github.com/Viet-Vibe-Foundation/main-web/wiki/Stripe-Integration-Documentation)
+- Please read: [Stripe Integration Documentation](https://github.com/Viet-Vibe-Foundation/main-web/wiki/Stripe-Integration-Documentation)
