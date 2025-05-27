@@ -63,6 +63,10 @@ Welcome to the Viet Vibe Foundation's main web project repository! This project 
     - [Query Endpoints](#query-endpoints)
 11. [Stripe](#stripe)
     - [Stripe Documents](#stripe-documents)
+12. [Notification - Error handling](#notification-and-error-handling)
+    - [Notification Library](#notification-library)
+    - [Sonner Usage](#sonner-usage)
+    - [Error handling instructions](#error-handling-instructions)
 </details>
 
 ---
@@ -366,3 +370,50 @@ As part of our commitment to accessibility as a non-profit organization to promo
 
 ### Stripe Documents
 - Please read: [Stripe Integration Documentation](https://github.com/Viet-Vibe-Foundation/main-web/wiki/Stripe-Integration-Documentation)
+
+---
+
+## Notification and Error handling
+
+### Notification Library
+- We are using toast from [Sonner library](https://ui.shadcn.com/docs/components/sonner) from shadcn/ui to display notifications/errors
+
+### Sonner Usage
+- For successful messages:
+
+     ```javascript
+        const currentDateTime = getCurrentDateTime()
+        toast.success('Success', {
+          description: (
+            <div className="flex flex-col gap-1">
+              <span>{response.message}</span>
+              <span style={{ color: "var(--muted-foreground)" }}>{currentDateTime}</span>
+            </div>
+          ),
+          style: {
+            color: '#22c55e' // green-500 color
+          }
+        })
+     ```
+
+- For unsuccessful messages:
+
+     ```javascript
+      toast.error('Error', {
+        description: (
+          <div className="flex flex-col gap-1">
+            <span>Something went wrong</span>
+            <span style={{ color: "var(--muted-foreground)" }}>{currentDateTime}</span>
+          </div>
+        ),
+        style: {
+          color: '#ef4444' // red-500 color
+        }
+      })
+     ```
+### Error handling instructions
+- Return readable and easy-to-understand messages, especially when they are for the users
+- Include the actual errors as well
+- Add colour for user-friendly alerts (e.g., red for errors, yellow for warnings, green for success) to improve clarity and visibility in the UI
+- Ensure technical errors are logged in the console or sent to a monitoring system, while users only see helpful guidance on what to do next
+- Avoid exposing sensitive information or internal server details in user-facing messages
