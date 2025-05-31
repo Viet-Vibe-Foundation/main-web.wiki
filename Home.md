@@ -81,7 +81,7 @@ To get started with the Viet Vibe Foundation web project, please follow the inst
  2. ### **Installation:**
    - Follow the instructions in the README file for the environment's installation steps.
 
- 3. ###**Environment Variables:**
+ 3. ### **Environment Variables:**
    - Make sure you have the necessary environment variables set up. These can be found in the [**Env Doc**](https://docs.google.com/spreadsheets/d/1HWzT14xOBQg8zwtJ3RfTpdCH8ENshvoSRAO7LeGP1IM/edit?usp=sharing) (only accessible to officers with a VVF Gmail account).
 
 ---
@@ -166,6 +166,12 @@ Below are the functionalities of each folder:
         ```
         npx prisma migrate
         ```
+      - **Connection Strings:** Available in [**Env Doc**](https://docs.google.com/spreadsheets/d/1HWzT14xOBQg8zwtJ3RfTpdCH8ENshvoSRAO7LeGP1IM/edit?usp=sharing).
+      - **To access the database in local:**
+      - Run `npx prisma studio` after ensuring the connection strings are in `.env`.
+      - `npx prisma migrate dev` to update the db, but **only** when it does not cause the database's deletion (please check carefully). When run, give a meaningful name for the migration.
+      - If you know what field is missing, then manually create a migration and use `npx prisma migrate resolve --applied #name`.
+      - Use `npx prisma db push` if migrate dev does not work.
 
    6. ### **Public**:
       - Contains all the images or icons we want our website to access locally in the hosting server.
@@ -197,8 +203,9 @@ Link to UML: [Click here](https://app.eraser.io/workspace/nOkoZHrVDCxuiehmKd4I?o
 4. **To access the database in local:**
    - Run `npx prisma studio` after ensuring the connection strings are in `.env`.
 5. To upload db changes, you can use either:
-   - `npx prisma migrate dev` for most of the time, but **only** when it does not cause the database's deletion (please check carefully). When run, give a meaningful name for the migration.  
-   - `npx prisma db push` if migrate dev does not work
+   - `npx prisma migrate dev` for most of the time, but **only** when it does not cause the database's deletion (please check carefully). When run, give a meaningful name for the migration.
+   - If you know what field is missing, then manually create a migration and use `npx prisma migrate resolve --applied name`
+   - Use `npx prisma db push` if migrate dev does not work 
 ---
 
 ## Extensions
