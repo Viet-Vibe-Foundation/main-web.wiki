@@ -424,3 +424,6 @@ As part of our commitment to accessibility as a non-profit organization to promo
 - Add colour for user-friendly alerts (e.g., red for errors, yellow for warnings, green for success) to improve clarity and visibility in the UI
 - Ensure technical errors are logged in the console or sent to a monitoring system, while users only see helpful guidance on what to do next
 - Avoid exposing sensitive information or internal server details in user-facing messages
+
+### Other sources
+- [Deep Wiki](https://deepwiki.com/Viet-Vibe-Foundation/main-web) 
