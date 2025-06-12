@@ -67,6 +67,7 @@ Welcome to the Viet Vibe Foundation's main web project repository! This project 
     - [Notification Library](#notification-library)
     - [Sonner Usage](#sonner-usage)
     - [Error handling instructions](#error-handling-instructions)
+13. [Other Sources](#other-sources)
 </details>
 
 ---
