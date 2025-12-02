@@ -83,9 +83,9 @@ To edit a post:
 ### b. Post Important Tips:
   1. To insert images, you can use the image's URL
   2. _**Important:**_:
-     - For image URLs, currently, we only accept images from two sources: [Unsplash](https://unsplash.com/s/photos/tennis) and [Google Drive](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing) (for more sources, please contact dev team):
+     - For image URLs, currently, we only accept images from only one source: [Google Drive](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing) (for more sources, please contact the dev team):
        - For Google Drive: 
-          - Please upload the images [here](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing)
+          - Please upload the images [here](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing). You can use current folder or add new folders for classification, but _always make sure to set permissions to everyone can view_
           - Use the format below, where the `xxx` is the image ID, and `sz=w1000` is the image's width which can be changed accordingly
           ```
           https://drive.google.com/thumbnail?id=xxx&sz=w1000
@@ -93,11 +93,6 @@ To edit a post:
           - To find image ID, go to the [**Google Drive folder**](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing) > right-click on image > Open in new tab. The image id will be inside the URL between "/d/" and "/view". For example: `https://drive.google.com/file/d/1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU/view` -> id is `1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU`.
 
              <img src="https://github.com/user-attachments/assets/0d17e259-6614-4821-ac23-e141e4a4f1cd" width="600"> 
-
-       - For Unsplash: You can edit "?w=xxxx" to get the xxxx width in pixels
-
-         <img src="https://github.com/user-attachments/assets/4f39203c-bd9a-466e-a5ba-41fbd25ad46a" height="25">
-
 
   3. You can align images/texts using these 2 buttons in the editor tool: <img src="https://github.com/user-attachments/assets/84cf7b1d-b256-4741-9108-9e6f68401bfb" width="50"> (Tab or Space button will not work)
 
