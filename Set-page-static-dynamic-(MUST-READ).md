@@ -160,13 +160,3 @@ When you look at a page, ask:
 
 * `force-static` for completely static
 * `revalidate` for “static but refresh sometimes”
-
----
-
-If you want, you can paste a route list (just paths) and I’ll tag each one:
-
-* `force-static`
-* `revalidate`
-* `force-dynamic`
-
-in one clean table for your project.
