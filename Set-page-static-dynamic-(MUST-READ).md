@@ -1,8 +1,3 @@
-Nice, let’s crystallize this 👇
-I’ll give you a **hard list** you can mentally check every time.
-
----
-
 ## 🧱 Golden rule
 
 A page **cannot be static / must be dynamic** when its **HTML for a GET request** depends on:
