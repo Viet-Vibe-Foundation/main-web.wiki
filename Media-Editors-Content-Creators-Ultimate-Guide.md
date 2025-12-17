@@ -94,6 +94,9 @@ To edit a post:
 
              <img src="https://github.com/user-attachments/assets/0d17e259-6614-4821-ac23-e141e4a4f1cd" width="600"> 
 
+             <img width="600" alt="image" src="https://github.com/user-attachments/assets/297c2297-a4f7-484d-9ef7-4109d170188b" />
+
+
   3. You can align images/texts using these 2 buttons in the editor tool: <img src="https://github.com/user-attachments/assets/84cf7b1d-b256-4741-9108-9e6f68401bfb" width="50"> (Tab or Space button will not work)
 
 
