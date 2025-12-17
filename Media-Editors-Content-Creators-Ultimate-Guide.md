@@ -86,9 +86,9 @@ To edit a post:
      - For image URLs, currently, we only accept images from only one source: [Google Drive](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing) (for more sources, please contact the dev team):
        - For Google Drive: 
           - Please upload the images [here](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing). You can use current folder or add new folders for classification, but _always make sure to set permissions to everyone can view_
-          - Use the format below, where the `xxx` is the image ID, and `sz=w1000` is the image's width which can be changed accordingly
+          - Use the format below, where the `xxx` is the image ID
           ```
-          https://drive.google.com/thumbnail?id=xxx&sz=w1000
+          https://drive.google.com/thumbnail?id=xxx
           ```
           - To find image ID, go to the [**Google Drive folder**](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing) > right-click on image > Open in new tab. The image id will be inside the URL between "/d/" and "/view". For example: `https://drive.google.com/file/d/1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU/view` -> id is `1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU`.
 
