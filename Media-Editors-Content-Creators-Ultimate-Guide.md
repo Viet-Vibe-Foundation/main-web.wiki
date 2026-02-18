@@ -90,7 +90,7 @@ To edit a post:
           ```
           https://drive.google.com/thumbnail?id=xxx
           ```
-          - To find image ID, go to the [**Google Drive folder**](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing) > right-click on image > Open in new tab. The image id will be inside the URL between "/d/" and "/view". For example: `https://drive.google.com/file/d/1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU/view` -> id is `1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU`.
+          - To find image ID, go to the [**Google Drive folder**](https://drive.google.com/drive/folders/1uIa8JaopMOugtjboigiN3frZ1AzAWauB?usp=sharing) > right-click on image > Open in new tab. The image id will be inside the URL between "/d/" and "/view". For example: `https://drive.google.com/file/d/1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU/view` -> id is `1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU`. You can use either `https://drive.google.com/file/d/1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU/view` or `https://drive.google.com/thumbnail?id=1RcAKxLd76W-Nuu9FdNYlxNDdEDBD6RfU`
 
              <img src="https://github.com/user-attachments/assets/0d17e259-6614-4821-ac23-e141e4a4f1cd" width="600"> 
 
